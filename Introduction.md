@@ -1,4 +1,4 @@
-# Introduction
+# What is it?
 
 **ibQ2D** is an open-source, cross-platform, low-level 2D game development framework written in Java. 
 
