@@ -8,7 +8,7 @@ Here is a detailed description of them.
 | **`onEnable()`**  | Called when a `GameListener` object has been _enabled_. |
 | **`start()`**     | Called right after `onEnable()`. It's not called if the `GameListener` object is _disabled_! Also, it is important to understand that it is called only once in the given scene (per `GameListener` object)!|
 | **`onDisable()`**  | Called when a `GameListener` object has been _disabled_. |
-| **`destroy()`**   | Called when a different_(/current)_ scene is about to load_(/restart)_, or when the application is closed by the user. |
+| **`destroy()`**   | Called when a different_ (/current) _ scene is about to load_ (/restart) _, or when the application is closed by the user. |
 | **`onQuit()`** | Called when the user closes the application. |
 
 The following diagram shows a flowchart of these event functions.
