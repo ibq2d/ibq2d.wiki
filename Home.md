@@ -1,1 +1,1 @@
-Welcome to the ibq2d wiki!
+Welcome to the **ibQ2D** wiki!
