@@ -1,6 +1,7 @@
 Every game on **ibQ2D** should have at least one scene! You can think of it as a wrapper for all _GameListener_ objects present in it. A scene, therefore, consists of them.
 
 Let's have a look at how you can set it up.
+
 `public class MainScene extends Scene {`
 
     `@Override`
