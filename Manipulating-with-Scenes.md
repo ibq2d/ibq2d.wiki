@@ -10,7 +10,9 @@ Let's have a look at how you can set it up.
              AddToScene(new HUD());
           }
     }
-Suppose we want to create a scene called `MainScene`, which consist of `Player`, `Enemy` and `HUD` `GameListener` objects. Our `MainScene` class have to extend `Scene` and override `initializeScene()` method, where we have to add our objects to the scene using `AddToScene()` method. Note that `AddToScene()` method takes a `GameListener` object as it's parameter. _You do nothing more then add objects to a scene in your scene class!_
+Suppose we want to create a scene called `MainScene`, which consist of `Player`, `Enemy` and `HUD` `GameListener` objects. Our `MainScene` class have to extend `Scene` and override `initializeScene()` method, where we have to add our objects to the scene using `AddToScene()` method. Note that `AddToScene()` method takes a `GameListener` object as it's parameter. 
+
+_You do nothing more then add objects to a scene in your scene class!_
 
 To let the engine know that you have created a scene, you need to add it [...]
 
