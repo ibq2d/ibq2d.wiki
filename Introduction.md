@@ -9,6 +9,9 @@ It is currently in a stage of active development and new features are constantly
 
 # External libraries used
 [OpenGL](https://www.opengl.org/)
+
 [OpenAL](https://www.openal.org/)
+
 [LWJGL](https://www.lwjgl.org)
+
 [Slick2D](http://slick.ninjacave.com/)
