@@ -4,7 +4,7 @@ Here is a detailed description of them.
 
 | function name | description |
 | ------------- | ---------- |
-| `**awake()**`     | Called only once when the scene is being loaded. The place to do all initialization needed.      |
+| **`awake()`**     | Called only once when the scene is being loaded. The place to do all initialization needed.      |
 | `onEnable()`  | Called when a `GameListener` object has been _enabled_. |
 | `start()`     | Called right after `onEnable()`. It's not called if the `GameListener` object is _disabled_! Also, it is important to understand that it is called only once in the given scene (per `GameListener` object)!|
 | `destroy()`   | Called when a different_(/current)_ scene is about to load_(/restart)_, or when the application is closed by the user. |
