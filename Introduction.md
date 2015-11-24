@@ -4,7 +4,7 @@
 
 It lets you customise every possible aspect of your game, starting from rendering to physics. With ibQ2D you get basic things you'll need to be able to write your own game: text and texture rendering, geometry math, collision detection, input handling, scene system. 
 
-<sub><i>The framework is currently in a stage of active development and new features are constantly being added.</i></sub>
+<sub><i>The framework is currently in a stage of active development and new features are constantly being added, bugs found and fixed.</i></sub>
 
 
 ***
