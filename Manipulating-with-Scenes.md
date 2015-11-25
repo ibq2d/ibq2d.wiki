@@ -14,10 +14,14 @@ Suppose we want to create a scene called `MainScene`, which consist of `Player`,
 
 _You do nothing more then add objects to a scene in your scene class!_
 
-To let the engine know that you have created a scene, you need to add it [...]
+To let the engine know that you have created a scene, you need to explicitly add it to `scenes` array in `Application` class:
 
-Now suppose something happens and we want to change our scene to _"SomeOtherScene"_. We can do this using `load()` method in  `Application` class:
+`public static final Scene scenes[] = new Scene[] { new MainScene() };`
 
-`Application.load("SomeOtherScene");`
+***
+
+Now suppose something happens and we want to change our scene to _"SomeOtherScene"_. We can do this using `load()` method in  `SceneManager` class:
+
+`SceneManager.load("SomeOtherScene");`
 
 After this call, ibQ2D will take care of all `GameListener` objects in the `MainScene` and load `SomeOtherScene`
