@@ -7,8 +7,6 @@ The following table describes all fields you may need to change to customize you
 | **`APP_NAME`**  | The application name which will be shown as a window title  |
 | **`WIDTH`**  | The _width_ of the window (set in pixels)  |
 | **`HEIGHT`**  | The _height_ of the window (set in pixels)  |
-| **`originX`**  | The _x_ coordinate of the origin of your game space (set in pixels)  |
-| **`originY`**  | The _y_ coordinate of the origin of your game space (set in pixels)  |
 | **`targetFrameRate`**  | Normal rendering speed of your game. Note that this _does not guarantee_ the frame rate you set (for example, if the computer is too slow to handle your game, it may drop) (set in FPS)  |
 | **`horizontalAxis`**  | This sets up your default horizontal movement buttons. Should be from left to right. **Do NOT** change the length of the array, you may only modify its contents!  |
 | **`verticalAxis`**  | This sets up your default vertical movement buttons. Should be from bottom to top. **Do NOT** change the length of the array, you may only modify its contents!  |
