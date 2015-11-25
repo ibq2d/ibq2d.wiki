@@ -5,8 +5,8 @@ The following table describes all fields you may need to change to customize you
 | field         | description |
 | :------------- | ------------- |
 | **`APP_NAME`**  | The application name which will be shown as a window title  |
-| **`WIDTH`**  | The width of the window (set in pixels)  |
-| **`HEIGHT`**  | The height of the window (set in pixels)  |
+| **`WIDTH`**  | The _width_ of the window (set in pixels)  |
+| **`HEIGHT`**  | The _height_ of the window (set in pixels)  |
 | **`originX`**  | The _x_ coordinate of the origin of your game space (set in pixels)  |
 | **`originY`**  | The _y_ coordinate of the origin of your game space (set in pixels)  |
 | **`targetFrameRate`**  | Normal rendering speed of your game. Note that this _does not guarantee_ the frame rate you set (for example, if the computer is too slow to handle your game, it may drop) (set in FPS)  |
