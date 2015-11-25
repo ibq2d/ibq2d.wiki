@@ -16,7 +16,7 @@ _You do nothing more then add objects to a scene in your scene class!_
 
 To let the engine know that you have created a scene, you need to explicitly add it to `scenes` array in `Application` class:
 
-`public static final Scene scenes[] = new Scene[] { **new MainScene()** };`
+`public static final Scene scenes[] = new Scene[] { `**`new MainScene()`**` };`
 
 ***
 
