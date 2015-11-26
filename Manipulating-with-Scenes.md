@@ -24,4 +24,4 @@ Now suppose something happens and we want to change our scene to _"SomeOtherScen
 
 `SceneManager.load("SomeOtherScene");`
 
-After this call, ibQ2D will take care of all `GameListener` objects in the `MainScene` and load `SomeOtherScene`
+After this call, **ibQ2D will take care of all `GameListener` objects** in the `MainScene` and load `SomeOtherScene`
