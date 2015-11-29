@@ -1,4 +1,4 @@
-Every game created with ibQ2D should have at least one scene! You can think of it as a wrapper for all _GameListener_ objects present in it. A scene itself, therefore, consists of them.
+Every game created with ibQ2D should have at least one scene! You can think of a scene as a wrapper for all _GameListener_ objects present in it. A scene itself, therefore, consists of them.
 # Adding a scene
 Let's have a look at how you can set up your first scene.
 
