@@ -1,6 +1,8 @@
 Every game on ibQ2D should have at least one scene! You can think of it as a wrapper for all _GameListener_ objects present in it. A scene itself, therefore, consists of them.
+# Adding a scene
+Let's have a look at how you can set up your first scene.
 
-Let's have a look at how you can set it up.
+Suppose we want to create a scene called `MainScene`, which consists of `Player`, `Enemy` and `HUD` `GameListener` objects.
 
     public class MainScene extends Scene {
        @Override
@@ -10,7 +12,7 @@ Let's have a look at how you can set it up.
              AddToScene(new HUD());
           }
     }
-Suppose we want to create a scene called `MainScene`, which consist of `Player`, `Enemy` and `HUD` `GameListener` objects. Our `MainScene` class have to extend `Scene` and override `initializeScene()` method, where we have to add our objects to the scene using `AddToScene()` method. Note that `AddToScene()` method takes a `GameListener` object as it's parameter. 
+ So, our `MainScene` class have to extend `Scene` and override `initializeScene()` method. In this method we have to add our `GameListener` objects to the scene using `AddToScene()` method. Note that `AddToScene()` method takes a `GameListener` object as it's parameter. 
 
 _You do nothing more then add objects to a scene in your scene class!_
 
@@ -19,9 +21,21 @@ To let the engine know that you have created a scene, you need to explicitly add
 `public static final Scene scenes[] = new Scene[] { `**`new MainScene()`**` };`
 
 ***
-
-Now suppose something happens and we want to change our scene to _"SomeOtherScene"_. We can do this using `load()` method in  `SceneManager` class:
+# Loading another scene
+Now suppose something happens and we want to change our scene to _"SomeOtherScene"_. After creating and adding it to `scenes` array, we can do this using `load()` method in  `SceneManager` class:
 
 `SceneManager.load("SomeOtherScene");`
 
-After this call, **ibQ2D will take care of all `GameListener` objects** in the `MainScene` and load `SomeOtherScene`
+After this call, **the engine will take care of all `GameListener` objects** in the `MainScene` and load `SomeOtherScene`.
+
+***
+# Additive scene loading
+Loading a scene additive is just like normal scene loading, except all of the objects in the current scene _will NOT_ be destroyed. You can load a scene additive like this:
+
+`SceneManager.loadAdditive("SomeOtherScene");`
+ 
+unloading is similar:
+
+`SceneManager.unloadAdditive("SomeOtherScene");`
+
+Note that simply loading a scene additive doesn't change your current scene, thus, no matter how many additive scenes you have loaded, `Application.loadedScene()` will still return an index of your _not-additive_ loaded scene.
