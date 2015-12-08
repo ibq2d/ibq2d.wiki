@@ -14,7 +14,7 @@ Suppose we want to create a scene called `MainScene`, which consists of `Player`
     }
  So, our `MainScene` class have to extend `Scene` and override `initializeScene()` method. In this method we have to add our `GameListener` objects to the scene using `AddToScene()` method. Note that `AddToScene()` method takes a `GameListener` object as it's parameter.
 
-You can add _persistent_ `GameListener` objects to a scene, meaning that if the scene changes or restarts they will not be destroyed. A good example using this technique will be setting a background music object persistent, so that the music won't stop when changing scenes. You do this by calling `AddToScenePersistent()` method when registering `GameListener` objects in your scene.
+You can add _persistent_ `GameListener` objects to a scene, meaning that if the scene changes or restarts they will not be destroyed. A good example using this technique will be setting a background music object to be persistent, so that the music won't stop when changing scenes. You do this by calling `AddToScenePersistent()` method when registering `GameListener` objects in your scene.
 
 _You do nothing more then add objects to a scene in your scene class!_
 
