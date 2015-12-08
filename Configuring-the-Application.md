@@ -5,9 +5,7 @@ The following table describes all fields you may need to change to customize you
 | field         | description |
 | :------------- | ------------- |
 | **`APP_NAME`**  | The application name which will be shown as a window title  |
-| **`PATH_TO_TEXTURES`**
-**`PATH_TO_AUDIO`**
-**`PATH_TO_FONTS`** | Full path to  where your textures, audios and fonts are located. Should start with `./` and end with `/`. For example: `./assets/textures/`  |
+| **`PATH_TO_TEXTURES`** **`PATH_TO_AUDIO`** **`PATH_TO_FONTS`** | Full path to  where your textures, audios and fonts are located. Should start with `./` and end with `/`. For example: `./assets/textures/`  |
 | **`WIDTH`**  | The _width_ of the window (set in pixels)  |
 | **`HEIGHT`**  | The _height_ of the window (set in pixels)  |
 | **`targetFrameRate`**  | Normal rendering speed of your game. Note that this _does not guarantee_ the frame rate you set (for example, if the computer is too slow to handle your game, it may drop) (set in FPS)  |
