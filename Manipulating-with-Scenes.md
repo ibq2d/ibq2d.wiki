@@ -32,7 +32,7 @@ After this call, **the engine will take care of all `GameListener` objects** in 
 
 ***
 # Additive scene loading
-Loading a scene additive is just like normal scene loading, except all of the objects in the current scene _will NOT_ be destroyed. You can load a scene additive like this:
+Loading a scene additive is just like normal scene loading, except all objects in an additively loaded scene _will NOT_ be destroyed. You can load a scene additive like this:
 
 `SceneManager.loadAdditive("SomeOtherScene");`
  
