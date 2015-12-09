@@ -15,9 +15,6 @@ It lets you customise every possible aspect of your game, starting from renderin
 ***
 
 # External libraries used
-[OpenGL](https://www.opengl.org/)
-
-[OpenAL](https://www.openal.org/)
 
 [LWJGL](https://www.lwjgl.org)
 
