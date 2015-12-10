@@ -11,7 +11,7 @@ It lets you customise every possible aspect of your game, starting from renderin
 
 # Demos
 
-
+<a href="https://github.com/ibq2d/pong" target="_blank">**Pong - a simple 2D pong**</a>
 ***
 
 # External libraries used
