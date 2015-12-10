@@ -16,7 +16,7 @@ Suppose we want to create a scene called `MainScene`, which consists of `Player`
 
 You can add _persistent_ `GameListener` objects to a scene, meaning that if the scene changes or restarts they will not be destroyed. A good example using this technique will be setting a background music object to be persistent, so that the music won't stop when changing scenes. You do this by calling `AddToScenePersistent()` method when registering `GameListener` object in your scene.
 
-**Note** that the engine ensures that there are no duplications made when using `AddToScenePersistent()`. **However**, it is recommended to use a <a href="https://en.wikipedia.org/wiki/Singleton_pattern" target="_blank">singleton pattern</a> on persistent objects, so that there are no memory leaks created.
+**Note** that the engine ensures that there are no object duplications made when using `AddToScenePersistent()`. **However**, it is recommended to use a <a href="https://en.wikipedia.org/wiki/Singleton_pattern" target="_blank">singleton pattern</a> on persistent objects, so that there are no memory leaks created.
 
 To let the engine know that you have created a scene, you need to explicitly add it to `scenes` array in `Application` class:
 
