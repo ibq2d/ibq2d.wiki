@@ -6,7 +6,7 @@ Here is a detailed description of them.
 | ------------- | ---------- |
 | **`awake()`**     | Called only once when the scene is being loaded. The place to do all initialization needed.      |
 | **`onEnable()`**  | Called when a `GameListener` object has been _enabled_. |
-| **`start()`**     | Called right after `onEnable()` and only if the `GameListener` object is _enabled_!<br> Also, it is important to understand that it is called only once in the given scene (per `GameListener` object)!|
+| **`start()`**     | Called right after `onEnable()` and only if the `GameListener` object is _enabled_!<br> Also, it is important to understand that this method is called only once in the given scene (per `GameListener` object)!|
 | **`update()`**    | Called every frame and only if the `GameListener` object is _enabled_! A place to update your game world.    |
 | **`draw()`**    | Called every frame and only if the `GameListener` object is _enabled_! A place to draw your objects in the game world.   |
 | **`onDisable()`**  | Called when a `GameListener` object has been _disabled_. |
