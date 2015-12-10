@@ -1,4 +1,4 @@
-**ibQ2D**, like most of the game engines, is an event driven. It lets you control the flow of your game through the callback functions. They are called _on each_ `GameListener` object present in the _current_ scene.
+**ibQ2D**, like most of the game engines, is an event driven system. It lets you control the flow of your game through the callback functions. They are called _on each_ `GameListener` object present in the _current_ scene.
 
 Here is a detailed description of them.
 
