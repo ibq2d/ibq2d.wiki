@@ -16,6 +16,6 @@ It lets you customise every possible aspect of your game, starting from renderin
 
 # External libraries used
 
-[LWJGL](https://www.lwjgl.org)
+<a href="https://www.lwjgl.org" target="_blank">LWJGL</a>
 
-[Slick2D](http://slick.ninjacave.com/)
+<a href="http://slick.ninjacave.com/ target="_blank">Slick2D</a>
