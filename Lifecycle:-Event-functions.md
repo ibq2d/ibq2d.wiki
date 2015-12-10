@@ -2,7 +2,7 @@
 
 Here is a detailed description of them.
 
-| function name | description |
+| method name | description |
 | ------------- | ---------- |
 | **`awake()`**     | Called only once when the scene is being loaded. The place to do all initialization needed.      |
 | **`onEnable()`**  | Called when a `GameListener` object has been _enabled_. |
